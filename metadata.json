@@ -1,0 +1,6 @@
+{
+  "name": "LifeLine AI",
+  "description": "AI-Powered Emergency Response Assistant providing real-time medical guidance, voice assistance, and SOS location sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
